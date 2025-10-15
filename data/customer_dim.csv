@@ -1,0 +1,5 @@
+customer_id;name;email;city;join_date
+C001;Alice Doe;alice@example.com;Cape Town;2023/01/10
+C002;Bob Smith;Durban;bob@xyz;2025/12/01
+C003;Null;charlie@example.com;Joburg;2024/05/01
+C004;Dana White;dana@example.com;PE;2028/03/20
